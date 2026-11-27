@@ -348,3 +348,116 @@ body {
   height: 24px;
   display: block;
 }
+
+
+
+@media (max-width: 440px) {
+  .container {
+    padding: 0 24px;
+  }
+  .photo{
+    padding-left: 20px;
+  }
+  .menu {
+    display: none;
+  }
+
+  .hero {
+    padding: 32px 0 80px 0;
+  }
+  .main {
+    flex-direction: column-reverse;
+    gap: 32px;
+  }
+  .media {
+    width: 100%;
+  }
+  .info {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+  .title {
+    font-size: 30px;
+    line-height: 42px;
+  }
+  .desc {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .about {
+    padding: 80px 0;
+  }
+  .wrap {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .pic {
+    width: 100%;
+  }
+  .content {
+    width: 100%;
+  }
+  .heading {
+    font-size: 30px;
+    line-height: 42px;
+  }
+
+  .services {
+    padding: 80px 0;
+  }
+  .top {
+    text-align: left;
+    margin-bottom: 48px;
+  }
+  .cards {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .card {
+    width: auto;
+    padding: 48px 24px;
+  }
+
+  .reviews {
+    padding: 80px 0;
+  }
+  .head {
+    text-align: left;
+    margin-bottom: 48px;
+  }
+  .list {
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .item {
+    width: auto;
+    padding: 32px 24px;
+  }
+
+  .contact {
+    padding: 80px 0;
+  }
+  .reach {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 64px;
+  }
+  .left {
+    width: 100%;
+  }
+  .right {
+    width: 100%;
+  }
+
+  .footer {
+    padding: 64px 0;
+  }
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+}
