@@ -141,3 +141,131 @@ body {
   line-height: 26px;
   color: #767676;
 }
+
+
+.services {
+  width: 100%;
+  background-color: #F9F9F9;
+  padding: 110px 0;
+  border-bottom: 1px solid #CCF4E6;
+}
+.top {
+  max-width: 520px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 64px;
+}
+.subtitle {
+  font-size: 16px;
+  line-height: 26px;
+  color: #0F241D;
+  margin-top: 12px;
+}
+.subtitle span {
+  color: #69B99D;
+  font-weight: 700;
+}
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+.card {
+  width: 32%;
+  background-color: white;
+  padding: 58px 48px;
+  border-bottom: 4px solid #69B99D;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.icon {
+  margin-bottom: 24px;
+  display: block;
+}
+.caption {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  color: #0F241D;
+  margin-bottom: 12px;
+}
+.note {
+  font-size: 16px;
+  line-height: 26px;
+  color: #767676;
+}
+
+
+.reviews {
+  width: 100%;
+  background-color: white;
+  padding: 110px 0;
+  border-bottom: 1px solid #CCF4E6;
+}
+.head {
+  max-width: 480px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 64px;
+}
+.list {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+.item {
+  width: 48%;
+  background-color: white;
+  border: 1px solid #F0F0F0;
+  border-radius: 4px;
+  padding: 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.quote {
+  font-size: 16px;
+  line-height: 26px;
+  color: #0F241D;
+  margin-bottom: 24px;
+}
+.quote span {
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  line-height: 16px;
+  color: #69B99D;
+  font-weight: 700;
+}
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: block;
+}
+.name {
+  font-size: 16px;
+  color: #767676;
+}
+.dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #E4E4E4;
+}
+.green {
+  background-color: #69B99D;
+}
