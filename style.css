@@ -313,3 +313,38 @@ body {
   font-size: 16px;
   color: #767676;
 }
+
+.footer {
+  width: 100%;
+  background-color: #69B99D;
+  padding: 64px 0;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.mark {
+  display: block;
+  margin-bottom: 24px;
+}
+.copy {
+  font-size: 16px;
+  line-height: 28px;
+  color: #F9F9F9;
+}
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.soc {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
