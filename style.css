@@ -269,3 +269,47 @@ body {
 .green {
   background-color: #69B99D;
 }
+
+
+.contact {
+  width: 100%;
+  background-color: #F9F9F9;
+  padding: 110px 0;
+}
+.reach {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+.left {
+  width: 38%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.whatsapp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ico {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+.right {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.data {
+  font-size: 16px;
+  color: #767676;
+}
