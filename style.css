@@ -24,15 +24,7 @@ body {
   height: 72px;
 }
 .logo {
-  font-family: "Poppins", sans-serif;
-  font-size: 24px;
-  font-weight: 700;
-  color: #0F241D;
   display: block;
-  text-decoration: none;
-}
-.logo span {
-  color: #69B99D;
 }
 .menu {
   display: flex;
@@ -59,7 +51,7 @@ body {
 
 .hero {
   width: 100%;
-  padding: 90px 0 110px 0;
+  padding: 100px 0 110px 0;
   border-bottom: 1px solid #CCF4E6;
 }
 .main {
@@ -102,25 +94,50 @@ body {
   background-color: #559c83;
 }
 .media {
-  position: relative;
-  width: 52%;
-  padding-top: 50px;
-  padding-right: 60px;
-}
-.shape {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 82%;
-  height: 85%;
-  background-color: #CCF4E6;
-  border-radius: 4px;
-  z-index: 1;
+  width: 48%;
+  padding-right: 50px;
 }
 .photo {
-  position: relative;
   width: 100%;
   border-radius: 4px;
   display: block;
-  z-index: 2;
+}
+
+.about {
+  width: 100%;
+  background-color: white;
+  padding: 110px 0;
+  border-bottom: 1px solid #CCF4E6;
+}
+.wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 64px;
+}
+.pic {
+  width: 48%;
+}
+.img {
+  width: 100%;
+  border-radius: 4px;
+  display: block;
+}
+.content {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  line-height: 48px;
+  color: #0F241D;
+  margin-bottom: 6px;
+}
+.text {
+  font-size: 16px;
+  line-height: 26px;
+  color: #767676;
 }
